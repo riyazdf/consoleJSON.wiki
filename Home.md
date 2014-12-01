@@ -1,4 +1,7 @@
-CS164 Final Project Riyaz D. Faizullabhoy (-au) Andrew B. Fang (-av) Raymond Shiau (-at)
+ConsoleJSON
+* Riyaz D. Faizullabhoy (-au) 
+* Andrew B. Fang (-av) 
+* Raymond Shiau (-at)
 
 Project Proposal: https://docs.google.com/document/d/1tQkbaMUEVknAbKkTncpuw4tBTs-Oy2RapS13StRbs0Q/
 
