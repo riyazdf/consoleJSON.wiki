@@ -1,1 +1,7 @@
-Welcome to the consoleJSON wiki!
+CS164 Final Project Riyaz D. Faizullabhoy (-au) Andrew B. Fang (-av) Raymond Shiau (-at)
+
+Project Proposal: https://docs.google.com/document/d/1tQkbaMUEVknAbKkTncpuw4tBTs-Oy2RapS13StRbs0Q/
+
+PA6 Writeup: https://docs.google.com/document/d/1olqpvcxHMB3tEl_gfGbTvO5fb7trhtxS6QVNu25rvCQ/
+
+Design Document: https://docs.google.com/document/d/1hkGU-5WY58IMbAAEPPg6ltP-8RJmyH9z3LaAyQLmsn4/
